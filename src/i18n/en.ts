@@ -106,7 +106,7 @@ export const en: Dict = {
   },
   contact: {
     eyebrow: 'Contact',
-    title: 'Have a role or a project in mind? Send me an email.',
+    title: 'Interested? Send me an email or contact me through LinkedIn.',
     email: 'Email',
     copy: 'Copy email',
     copied: 'Email copied.',

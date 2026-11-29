@@ -104,7 +104,7 @@ export const pt = {
   },
   contact: {
     eyebrow: 'Contato',
-    title: 'Tem uma vaga ou um projeto em mente? Me mande um email.',
+    title: 'Se interessou? Me mande um email ou me contate pelo LinkedIn.',
     email: 'Email',
     copy: 'Copiar email',
     copied: 'Email copiado.',
