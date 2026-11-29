@@ -1,0 +1,115 @@
+/* Botões, chips e eyebrow compartilhados (DESIGN.md §4). */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 24px;
+  border: 1.5px solid var(--ink);
+  border-radius: var(--r-btn);
+  font-size: 16px;
+  font-weight: var(--w-medium);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    transform 160ms var(--ease),
+    background-color 160ms var(--ease),
+    color 160ms var(--ease);
+  touch-action: manipulation;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.primary {
+  background: var(--ink);
+  color: var(--canvas);
+}
+
+.primary:hover {
+  background: var(--charcoal);
+}
+
+.secondary {
+  background: var(--white);
+  color: var(--ink);
+  font-weight: var(--w-body);
+}
+
+.secondary:hover {
+  background: var(--lifted);
+}
+
+.onInk {
+  border-color: var(--on-ink-line);
+  background: transparent;
+  color: var(--on-ink);
+  font-weight: var(--w-body);
+}
+
+.onInk:hover {
+  border-color: var(--on-ink);
+}
+
+.onInk:focus-visible {
+  outline-color: var(--on-ink);
+}
+
+.large {
+  min-height: 56px;
+  padding: 16px 40px;
+  border-radius: var(--r-stadium);
+}
+
+.arrow {
+  font-weight: var(--w-body);
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: var(--w-bold);
+  line-height: 1;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: '';
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--signal);
+}
+
+.eyebrowOnInk {
+  color: var(--on-ink-muted);
+}
+
+.eyebrowOnInk::before {
+  background: var(--signal-light);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+  background: var(--white);
+  font-size: 14px;
+  line-height: 20px;
+}

@@ -1,0 +1,151 @@
+.hero {
+  padding-top: calc(24px + var(--nav-h) + clamp(56px, 9vw, 112px));
+  padding-bottom: var(--section-y);
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  align-items: end;
+  gap: 32px 64px;
+}
+
+.title {
+  margin-top: 24px;
+  font-size: clamp(40px, 5.6vw, 64px);
+  line-height: 1;
+  max-width: 13ch;
+}
+
+.aside {
+  display: grid;
+  gap: 32px;
+  padding-bottom: 6px;
+}
+
+.text {
+  max-width: 44ch;
+  font-size: 18px;
+  line-height: 1.45;
+  color: var(--charcoal);
+}
+
+.ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.stage {
+  position: relative;
+  margin-top: clamp(48px, 7vw, 80px);
+}
+
+.video {
+  aspect-ratio: 16 / 10;
+  max-height: 72vh;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: var(--r-stadium);
+}
+
+.caption {
+  position: absolute;
+  inset: auto 24px 24px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  pointer-events: none;
+}
+
+.caption > * {
+  pointer-events: auto;
+}
+
+.tag {
+  padding: 8px 20px;
+  border-radius: var(--r-pill);
+  background: var(--white);
+  font-size: 14px;
+  font-weight: var(--w-medium);
+  box-shadow: var(--shadow-1);
+}
+
+/* O botão de pausa do vídeo fica no canto direito; o CTA fica ao lado dele. */
+.open {
+  margin-right: 60px;
+}
+
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0 32px;
+  margin-top: 48px;
+}
+
+.highlight {
+  display: grid;
+  gap: 8px;
+  height: 100%;
+  padding: 20px 0 8px;
+  border-top: 1px solid var(--line);
+  text-decoration: none;
+}
+
+.hDate {
+  font-size: 14px;
+  color: var(--slate);
+}
+
+.hName {
+  font-size: 20px;
+  font-weight: var(--w-medium);
+  letter-spacing: -0.02em;
+}
+
+.highlight:hover .hName {
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+}
+
+.hSummary {
+  font-size: 15px;
+  color: var(--granite);
+}
+
+@media (max-width: 1023px) {
+  .intro {
+    grid-template-columns: 1fr;
+  }
+
+  .title {
+    max-width: 16ch;
+  }
+
+  .highlights {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .caption {
+    position: static;
+    flex-direction: column;
+    align-items: stretch;
+    margin-top: 16px;
+  }
+
+  .tag {
+    align-self: flex-start;
+  }
+
+  .open {
+    margin-right: 0;
+  }
+
+  .highlights {
+    grid-template-columns: 1fr;
+  }
+}

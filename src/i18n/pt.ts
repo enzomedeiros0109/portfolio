@@ -1,0 +1,121 @@
+export const pt = {
+  meta: {
+    title: 'Enzo Sá | Desenvolvedor front-end',
+    locale: 'pt-BR',
+  },
+  skip: 'Pular para o conteúdo',
+  newTab: '(abre em nova aba)',
+  nav: {
+    label: 'Principal',
+    home: 'Enzo Sá, voltar ao início',
+    projects: 'Projetos',
+    about: 'Sobre',
+    contact: 'Contato',
+    openMenu: 'Abrir menu',
+    closeMenu: 'Fechar menu',
+  },
+  lang: {
+    label: 'Idioma',
+  },
+  hero: {
+    eyebrow: 'Desenvolvedor front-end',
+    title: 'Crio aplicações web com React e TypeScript.',
+    text: 'Estudo Engenharia da Computação na UNIFOR, em Fortaleza. Este ano publiquei vários projetos: uma rede social fictícia, um organizador de leituras com login e dois apps de clima.',
+    ctaProjects: 'Ver projetos',
+    ctaGithub: 'GitHub',
+    latest: 'Mais recente',
+    openCase: 'Abrir estudo de caso',
+    highlights: 'Projetos em destaque',
+  },
+  projects: {
+    eyebrow: 'Projetos',
+    title: 'Os quatro melhores projetos, do mais novo ao mais antigo',
+    intro:
+      'Todos são projetos individuais, publicados na Vercel e com código aberto no GitHub. O estudo de caso de cada um mostra o que construí e por que tomei certas decisões.',
+    caseStudy: 'Estudo de caso',
+    live: 'Ver ao vivo',
+    code: 'Código',
+    tools: 'Ferramentas',
+  },
+  caseStudy: {
+    close: 'Fechar estudo de caso',
+    context: 'Contexto',
+    role: 'Meu papel',
+    built: 'O que construí',
+    decisions: 'Decisões técnicas',
+    tools: 'Ferramentas',
+    desktop: 'Captura da versão desktop',
+    mobile: 'Captura da versão mobile',
+  },
+  video: {
+    play: 'Reproduzir vídeo',
+    pause: 'Pausar vídeo',
+  },
+  about: {
+    eyebrow: 'Sobre',
+    watermark: 'Sobre',
+    title: 'Desenvolvedor no TRE‑CE e estudante de Engenharia da Computação.',
+    paragraphs: [
+      'Moro em Fortaleza e curso Engenharia da Computação na UNIFOR, com conclusão prevista para 2028.',
+      'Desde agosto de 2026 trabalho como desenvolvedor full stack no Tribunal Regional Eleitoral do Ceará. Construo aplicações web institucionais com React e Tailwind CSS, consumo APIs REST com React Query e versiono o código em equipe seguindo o Gitflow.',
+      'Fora do trabalho, faço projetos pessoais com dados de APIs reais, autenticação, mapas e gráficos. Todos estão publicados e com o código aberto no GitHub.',
+    ],
+    photoAlt: 'Enzo Sá em frente a um avião de treinamento laranja e branco',
+    linkedin: 'Ver o perfil de Enzo Sá no LinkedIn',
+    skillsTitle: 'Habilidades',
+    skills: [
+      { group: 'Linguagens', items: ['TypeScript', 'JavaScript', 'HTML', 'CSS'] },
+      {
+        group: 'React',
+        items: ['React 19', 'React Router', 'React Query', 'React Hook Form', 'zod'],
+      },
+      { group: 'Interface', items: ['Tailwind CSS', 'shadcn/ui', 'Figma', 'Recharts', 'Leaflet'] },
+      { group: 'Dados', items: ['APIs REST', 'axios', 'Supabase'] },
+      { group: 'Ferramentas', items: ['Git, GitHub e Gitflow', 'Vite', 'oxlint', 'Vercel'] },
+      {
+        group: 'Idiomas',
+        items: ['Português (nativo)', 'Inglês (profissional fluente)', 'Alemão (básico)'],
+      },
+    ],
+    timelineTitle: 'Trajetória',
+    timeline: [
+      {
+        when: 'Ago 2026 – atual',
+        title: 'Desenvolvedor full stack',
+        place: 'Tribunal Regional Eleitoral do Ceará (TRE-CE)',
+      },
+      {
+        when: 'Fev – jun 2026',
+        title: 'Voluntário de engenharia de software',
+        place: 'Universidade de Fortaleza (UNIFOR)',
+      },
+      {
+        when: '2024 – 2028',
+        title: 'Bacharelado em Engenharia da Computação',
+        place: 'Universidade de Fortaleza (UNIFOR), em andamento',
+      },
+    ],
+    certificationsTitle: 'Certificados',
+    certifications: [
+      'Práticas de Cloud Services usando Swift com ênfase em Serviços Cognitivos',
+      'Conceitos e Fundamentos: Algoritmos e Programação Orientada a Objetos com Swift',
+      'Programação em C do básico ao avançado',
+    ],
+  },
+  contact: {
+    eyebrow: 'Contato',
+    title: 'Tem uma vaga ou um projeto em mente? Me mande um email.',
+    email: 'Email',
+    copy: 'Copiar email',
+    copied: 'Email copiado.',
+    copyFailed: 'Não consegui copiar. Selecione o endereço acima.',
+    linkedin: 'LinkedIn',
+    github: 'GitHub',
+    location: 'Local',
+    locationValue: 'Fortaleza, Ceará',
+    rights: 'Enzo Sá',
+    top: 'Voltar ao topo',
+  },
+}
+
+export type Dict = typeof pt

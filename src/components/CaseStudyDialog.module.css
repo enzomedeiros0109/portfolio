@@ -1,0 +1,176 @@
+.dialog {
+  width: min(1040px, calc(100% - 32px));
+  max-width: none;
+  max-height: calc(100dvh - 48px);
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-stadium);
+  background: var(--lifted);
+  color: var(--ink);
+  box-shadow: var(--shadow-2);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.dialog::backdrop {
+  background: rgb(20 20 19 / 0.6);
+}
+
+.dialog[open] {
+  animation: enter 320ms var(--ease);
+}
+
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}
+
+.content {
+  display: grid;
+  gap: 32px;
+  padding: clamp(24px, 4vw, 48px);
+}
+
+.head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.title {
+  margin-top: 16px;
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.05;
+}
+
+.summary {
+  margin-top: 12px;
+  max-width: 52ch;
+  font-size: 18px;
+  color: var(--charcoal);
+}
+
+.close {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid var(--ink);
+  border-radius: 50%;
+  background: var(--white);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.lead {
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  border-radius: var(--r-stadium);
+  background: var(--ghost);
+}
+
+.leadImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.note {
+  margin-top: -16px;
+  font-size: 14px;
+  color: var(--slate);
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  gap: 48px;
+}
+
+.text {
+  display: grid;
+  gap: 32px;
+  align-content: start;
+  max-width: 62ch;
+}
+
+.h3 {
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: var(--w-bold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--slate);
+}
+
+.list {
+  display: grid;
+  gap: 10px;
+}
+
+.list li {
+  position: relative;
+  padding-left: 20px;
+}
+
+.list li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 0.6em;
+  width: 6px;
+  height: 1.5px;
+  background: var(--ink);
+}
+
+.side {
+  display: grid;
+  gap: 32px;
+  align-content: start;
+}
+
+.phone {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background: var(--ghost);
+}
+
+.phoneImage {
+  width: 100%;
+  height: auto;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 767px) {
+  .dialog {
+    width: 100%;
+    max-height: 100dvh;
+    height: 100dvh;
+    border-radius: 0;
+  }
+
+  .lead {
+    border-radius: 24px;
+  }
+
+  .columns {
+    grid-template-columns: 1fr;
+  }
+
+  .phone {
+    width: min(260px, 70%);
+  }
+}

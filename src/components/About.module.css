@@ -1,0 +1,210 @@
+.section {
+  position: relative;
+  padding-block: var(--section-y);
+  overflow: hidden;
+}
+
+/* Título-marca-d'água creme sobre creme, sangrando pela borda. */
+.watermark {
+  position: absolute;
+  top: clamp(24px, 4vw, 64px);
+  left: -0.04em;
+  font-size: clamp(96px, 17vw, 240px);
+  font-weight: var(--w-medium);
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+  color: var(--ghost);
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+}
+
+.layout {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: center;
+  gap: 48px 64px;
+  padding-top: clamp(96px, 12vw, 176px);
+}
+
+.portraitCol {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.orbit {
+  position: absolute;
+  top: 50%;
+  left: 18%;
+  width: 190%;
+  height: auto;
+  color: var(--signal-light);
+  transform: translateY(-90%);
+  pointer-events: none;
+}
+
+.portrait {
+  position: relative;
+  width: 320px;
+  aspect-ratio: 1;
+}
+
+.photo {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--ghost);
+}
+
+/* CTA satélite: círculo branco encaixado no retrato, saindo ~40% para fora. */
+.satellite {
+  position: absolute;
+  right: 4%;
+  bottom: 4%;
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--ink);
+  box-shadow: var(--shadow-1);
+  transform: translate(40%, 0);
+  transition: transform 200ms var(--ease);
+}
+
+.satellite:hover {
+  transform: translate(40%, 0) rotate(-45deg);
+}
+
+.copy {
+  position: relative;
+  display: grid;
+  gap: 20px;
+  max-width: 560px;
+}
+
+.title {
+  font-size: clamp(30px, 3.4vw, 36px);
+  line-height: 1.22;
+}
+
+.paragraph {
+  font-size: 18px;
+  line-height: 1.45;
+  color: var(--charcoal);
+}
+
+.details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 48px 64px;
+  margin-top: clamp(64px, 9vw, 112px);
+}
+
+.h3 {
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+  font-weight: var(--w-bold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--slate);
+}
+
+.skills {
+  display: grid;
+}
+
+.skillRow {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 16px;
+  padding-block: 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.skillRow dt {
+  font-weight: var(--w-medium);
+}
+
+.skillRow dd {
+  color: var(--charcoal);
+}
+
+.timeline {
+  display: grid;
+}
+
+.step {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 2px 16px;
+  padding-block: 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.when {
+  grid-row: span 2;
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--slate);
+}
+
+.what {
+  font-weight: var(--w-medium);
+}
+
+.stack {
+  display: grid;
+  gap: 48px;
+  align-content: start;
+}
+
+.cert {
+  padding-block: 14px;
+  border-bottom: 1px solid var(--line);
+  color: var(--charcoal);
+}
+
+.where {
+  font-size: 15px;
+  color: var(--granite);
+}
+
+@media (max-width: 1023px) {
+  .layout {
+    grid-template-columns: 1fr;
+    justify-items: start;
+  }
+
+  .orbit {
+    display: none;
+  }
+
+  .details {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .portraitCol {
+    justify-content: flex-start;
+  }
+
+  .portrait {
+    width: 240px;
+  }
+
+  .skillRow,
+  .step {
+    grid-template-columns: 1fr;
+  }
+
+  .when {
+    grid-row: auto;
+  }
+}

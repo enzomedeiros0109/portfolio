@@ -1,0 +1,145 @@
+.wrap {
+  position: fixed;
+  inset: 24px 0 auto;
+  z-index: 50;
+  padding-inline: var(--gutter);
+  pointer-events: none;
+}
+
+.pill {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  max-width: 1080px;
+  height: var(--nav-h);
+  margin-inline: auto;
+  padding: 0 12px 0 32px;
+  border-radius: var(--r-pill);
+  background: rgb(255 255 255 / 0.96);
+  box-shadow: var(--shadow-1);
+  pointer-events: auto;
+}
+
+.brand {
+  font-size: 18px;
+  font-weight: var(--w-medium);
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.links {
+  display: flex;
+  gap: 48px;
+}
+
+.link {
+  display: inline-block;
+  padding: 10px 4px;
+  font-weight: var(--w-medium);
+  letter-spacing: -0.03em;
+  text-decoration: none;
+  text-underline-offset: 6px;
+}
+
+.link:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+}
+
+.end {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.menuButton {
+  display: none;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--white);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+/* Menu mobile: tela cheia sobre o creme. */
+.menu {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 24px var(--gutter) 40px;
+  border: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  overscroll-behavior: contain;
+  /* .wrap desliga pointer-events para não bloquear a página; o menu religa. */
+  pointer-events: auto;
+}
+
+.menu[open] {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 48px;
+}
+
+.menu[open] > .menuTop,
+.menu[open] > .menuLinks {
+  align-self: stretch;
+}
+
+.menu::backdrop {
+  background: var(--canvas);
+}
+
+.menuTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--nav-h);
+  padding: 0 12px 0 32px;
+  border-radius: var(--r-pill);
+  background: var(--white);
+  box-shadow: var(--shadow-1);
+}
+
+.menuTop .menuButton {
+  display: grid;
+}
+
+.menuLinks {
+  display: grid;
+  gap: 8px;
+}
+
+.menuLink {
+  display: block;
+  padding: 8px 0;
+  font-size: 40px;
+  font-weight: var(--w-medium);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+
+@media (max-width: 767px) {
+  .pill {
+    padding-left: 24px;
+  }
+
+  .links,
+  .end > [role='group'] {
+    display: none;
+  }
+
+  .menuButton {
+    display: grid;
+  }
+}

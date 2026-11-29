@@ -1,0 +1,121 @@
+import type { Dict } from './pt'
+
+export const en: Dict = {
+  meta: {
+    title: 'Enzo Sá | Front-end developer',
+    locale: 'en',
+  },
+  skip: 'Skip to content',
+  newTab: '(opens in a new tab)',
+  nav: {
+    label: 'Main',
+    home: 'Enzo Sá, back to top',
+    projects: 'Projects',
+    about: 'About',
+    contact: 'Contact',
+    openMenu: 'Open menu',
+    closeMenu: 'Close menu',
+  },
+  lang: {
+    label: 'Language',
+  },
+  hero: {
+    eyebrow: 'Front-end developer',
+    title: 'I build web apps with React and TypeScript.',
+    text: 'I study Computer Engineering at UNIFOR in Fortaleza, Brazil. This year I shipped many projects: a mock social network, a reading tracker with accounts, and two weather apps.',
+    ctaProjects: 'See projects',
+    ctaGithub: 'GitHub',
+    latest: 'Latest',
+    openCase: 'Open case study',
+    highlights: 'Featured projects',
+  },
+  projects: {
+    eyebrow: 'Projects',
+    title: 'The best four projects, newest first',
+    intro:
+      'All of them are solo projects, deployed on Vercel with the code on GitHub. Each case study covers what I built and why I made certain choices.',
+    caseStudy: 'Case study',
+    live: 'Live site',
+    code: 'Code',
+    tools: 'Tools',
+  },
+  caseStudy: {
+    close: 'Close case study',
+    context: 'Context',
+    role: 'My role',
+    built: 'What I built',
+    decisions: 'Technical decisions',
+    tools: 'Tools',
+    desktop: 'Desktop screenshot',
+    mobile: 'Mobile screenshot',
+  },
+  video: {
+    play: 'Play video',
+    pause: 'Pause video',
+  },
+  about: {
+    eyebrow: 'About',
+    watermark: 'About',
+    title: 'Developer at TRE‑CE and Computer Engineering student.',
+    paragraphs: [
+      'I live in Fortaleza, Brazil, and study Computer Engineering at UNIFOR, graduating in 2028.',
+      'Since August 2026 I’ve worked as a full stack developer at the Regional Electoral Court of Ceará (TRE-CE). I build internal web apps with React and Tailwind CSS, consume REST APIs with React Query and version code with the team using Gitflow.',
+      'Outside work, I build personal projects with real API data, authentication, maps and charts. All of them are live, with the code on GitHub.',
+    ],
+    photoAlt: 'Enzo Sá standing in front of an orange and white training aircraft',
+    linkedin: 'View Enzo Sá’s LinkedIn profile',
+    skillsTitle: 'Skills',
+    skills: [
+      { group: 'Programming', items: ['TypeScript', 'JavaScript', 'HTML', 'CSS'] },
+      {
+        group: 'React',
+        items: ['React 19', 'React Router', 'React Query', 'React Hook Form', 'zod'],
+      },
+      { group: 'Interface', items: ['Tailwind CSS', 'shadcn/ui', 'Figma', 'Recharts', 'Leaflet'] },
+      { group: 'Data', items: ['REST APIs', 'axios', 'Supabase'] },
+      { group: 'Tooling', items: ['Git, GitHub & Gitflow', 'Vite', 'oxlint', 'Vercel'] },
+      {
+        group: 'Languages',
+        items: ['Portuguese (native)', 'English (full professional)', 'German (elementary)'],
+      },
+    ],
+    timelineTitle: 'Timeline',
+    timeline: [
+      {
+        when: 'Aug 2026 – present',
+        title: 'Full stack developer',
+        place: 'Regional Electoral Court of Ceará (TRE-CE)',
+      },
+      {
+        when: 'Feb – Jun 2026',
+        title: 'Software engineering volunteer',
+        place: 'University of Fortaleza (UNIFOR)',
+      },
+      {
+        when: '2024 – 2028',
+        title: 'B.Eng. in Computer Engineering',
+        place: 'University of Fortaleza (UNIFOR), in progress',
+      },
+    ],
+    certificationsTitle: 'Certificates',
+    certifications: [
+      'Cloud Services Practices with Swift, focused on Cognitive Services',
+      'Concepts and Fundamentals: Algorithms and Object-Oriented Programming with Swift',
+      'C Programming from Basic to Advanced',
+    ],
+  },
+  contact: {
+    eyebrow: 'Contact',
+    title: 'Have a role or a project in mind? Send me an email.',
+    email: 'Email',
+    copy: 'Copy email',
+    copied: 'Email copied.',
+    copyFailed: 'Couldn’t copy. Select the address above.',
+    linkedin: 'LinkedIn',
+    github: 'GitHub',
+    location: 'Location',
+    locationValue: 'Fortaleza, Brazil',
+    rights: 'Enzo Sá',
+    top: 'Back to top',
+  },
+}
